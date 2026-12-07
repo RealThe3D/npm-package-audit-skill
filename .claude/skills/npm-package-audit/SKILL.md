@@ -8,7 +8,7 @@ user-invocable: true
 
 # Activation
 
-Activate this skill whenever the users requests "check if my NPM package is compliant."
+Activate this skill whenever the users requests "check if my NPM package is compliant." or when the agent/user is about to publish the package to npm.
 
 If this skill is called outside a JavaScript or TypeScript project, return "You must use this skill in a JavaScript or TypeScript project."
 
