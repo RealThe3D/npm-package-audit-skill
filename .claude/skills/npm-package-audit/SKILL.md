@@ -10,7 +10,7 @@ user-invocable: true
 
 Activate this skill whenever the users requests "check if my NPM package is compliant."
 
-If this skill is called outside a JavaScript or TypeScript project, return "You must this skill in a JavaScript or TypeScript project."
+If this skill is called outside a JavaScript or TypeScript project, return "You must use this skill in a JavaScript or TypeScript project."
 
 ## Instructions
 
